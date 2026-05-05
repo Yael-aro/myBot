@@ -15,7 +15,6 @@ const AFK_CHANNEL_ID = process.env.AFK_CHANNEL_ID;
 client.once('clientReady', () => {
   console.log(`Bot connecté: ${client.user.tag}`);
 });
-
 client.on('voiceStateUpdate', async (oldState, newState) => {
   try {
     console.log("OLD:", oldState.channelId);
